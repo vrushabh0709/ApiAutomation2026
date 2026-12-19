@@ -1,0 +1,16 @@
+{
+	"id": "2d2cc9e4-b945-467b-a020-e9cb1e6bfe3d",
+	"name": "ContactsAPI",
+	"values": [
+		{
+			"key": "ContactsAPI",
+			"value": "https://thinking-tester-contact-list.herokuapp.com",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": 0,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-13T08:29:56.017Z",
+	"_postman_exported_using": "Postman/12.39.6"
+}

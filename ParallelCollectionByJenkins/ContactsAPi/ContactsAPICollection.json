@@ -1,0 +1,108 @@
+{
+  "info": {
+    "_postman_id": "3936940d-86d5-4979-9776-e7cf95f9806d",
+    "name": "Contacts API- Fetch token dynamic way",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "21460146"
+  },
+  "item": [
+    {
+      "name": "login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "// Fetch Token\r\nconst response=pm.response.json();\r\nconst tokenID=response.token;\r\nconsole.log(\"Token ID : \"+ tokenID);\r\n//we are storing collection leven by using this method then we using set method\r\npm.collectionVariables.set(\"token_Id\", tokenID)"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"vrushabh07@gmail.com\",\r\n    \"password\": \"Vrushabh@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{ContactsAPI}}/users/login",
+          "host": [
+            "{{ContactsAPI}}"
+          ],
+          "path": [
+            "users",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetAllContacts",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token_Id}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://thinking-tester-contact-list.herokuapp.com/contacts",
+          "protocol": "https",
+          "host": [
+            "thinking-tester-contact-list",
+            "herokuapp",
+            "com"
+          ],
+          "path": [
+            "contacts"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0xts",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0brg",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_108q",
+      "secret": true
+    },
+    {
+      "key": "bearer_token_0e5x",
+      "secret": true
+    },
+    {
+      "key": "bearer_token_09f5",
+      "secret": true
+    },
+    {
+      "key": "token_Id",
+      "value": ""
+    }
+  ]
+}

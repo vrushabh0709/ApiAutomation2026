@@ -1,0 +1,56 @@
+{
+  "info": {
+    "_postman_id": "87e5d947-b7e9-4719-af1f-5adc3266455c",
+    "name": "SimpleCollection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "21460146"
+  },
+  "item": [
+    {
+      "name": "GetAllUser",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users/019c7512-eae0-76ca-867e-5f837195a675",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users",
+            "019c7512-eae0-76ca-867e-5f837195a675"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetUserById",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://gorest.co.in/public/v3/users/",
+          "protocol": "https",
+          "host": [
+            "gorest",
+            "co",
+            "in"
+          ],
+          "path": [
+            "public",
+            "v3",
+            "users",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
